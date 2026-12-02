@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Termes et conditions du concours ZYN - 10K Followers 2026."
+  >
+
+  <title>Termes et conditions - ZYN 10K Followers 2026</title>
+
+  <style>
+    :root {
+      --navy: #082638;
+      --cyan: #00a6c8;
+      --pink: #cf176e;
+      --ink: #17212b;
+      --muted: #66727f;
+      --line: #dce3e8;
+      --background: #f4f7f8;
+      --paper: #ffffff;
+      --warning: #fff5d8;
+      --maximum-width: 960px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--ink);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    a {
+      color: #006d87;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid #111111;
+      outline-offset: 3px;
+    }
+
+    header {
+      padding: 58px 20px 46px;
+      color: #ffffff;
+      background:
+        linear-gradient(
+          135deg,
+          #061d2b,
+          #064657 68%,
+          #80104f
+        );
+    }
+
+    .wrapper {
+      width: min(100%, var(--maximum-width));
+      margin: auto;
+    }
+
+    .company-name {
+      color: #91e4f2;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0.4rem 0 0.8rem;
+      font-size: clamp(2rem, 6vw, 4rem);
+      line-height: 1.04;
+    }
+
+    .subtitle {
+      margin: 0;
+      color: #d9edf1;
+      font-size: 1.15rem;
+    }
+
+    .metadata {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 22px;
+    }
+
+    .metadata-item {
+      padding: 6px 12px;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .print-button {
+      float: right;
+      padding: 10px 14px;
+      border: 0;
+      border-radius: 10px;
+      background: #ffffff;
+      color: #102835;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    main {
+      padding: 26px 20px 60px;
+    }
+
+    .notice,
+    .table-of-contents,
+    .legal-document {
+      border: 1px solid var(--line);
+      border-radius: 17px;
+      background: var(--paper);
+      box-shadow: 0 10px 30px rgba(8, 38, 56, 0.06);
+    }
+
+    .notice {
+      margin-bottom: 18px;
+      padding: 17px 21px;
+      border-color: #ecd390;
+      background: var(--warning);
+      color: #735000;
+    }
+
+    .notice strong {
+      display: block;
+    }
+
+    .table-of-contents {
+      margin-bottom: 18px;
+      padding: 22px;
+    }
+
+    .table-of-contents h2 {
+      margin: 0 0 10px;
+      font-size: 1.15rem;
+    }
+
+    .table-of-contents ol {
+      margin: 0;
+      padding-left: 22px;
+      columns: 2;
+      column-gap: 34px;
+    }
+
+    .table-of-contents li {
+      margin: 4px 0;
+      break-inside: avoid;
+    }
+
+    .table-of-contents a {
+      text-decoration: none;
+    }
+
+    .table-of-contents a:hover {
+      text-decoration: underline;
+    }
+
+    .legal-document {
+      padding: clamp(24px, 5vw, 56px);
+    }
+
+    section {
+      scroll-margin-top: 16px;
+    }
+
+    h2 {
+      margin: 2.2rem 0 0.8rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      font-size: 1.32rem;
+      line-height: 1.3;
+    }
+
+    section:first-child h2 {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+
+    h3 {
+      margin: 1.3rem 0 0.4rem;
+      font-size: 1.06rem;
+    }
+
+    p {
+      margin: 0.65rem 0;
+    }
+
+    ul {
+      padding-left: 1.25rem;
+    }
+
+    .prizes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 16px 0;
+    }
+
+    .prize {
+      padding: 15px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: #fbfcfd;
+    }
+
+    .prize strong {
+      display: block;
+      color: #044759;
+    }
+
+    .to-complete {
+      padding: 1px 5px;
+      border: 1px dashed var(--pink);
+      border-radius: 5px;
+      background: #fff0f7;
+      color: #8b0b4d;
+      font-weight: 700;
+    }
+
+    .signature {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+    }
+
+    .legal-note {
+      margin-top: 32px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    footer {
+      padding: 0 20px 35px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        padding-top: 38px;
+      }
+
+      .print-button {
+        float: none;
+        margin-bottom: 20px;
+      }
+
+      .table-of-contents ol {
+        columns: 1;
+      }
+
+      .prizes {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        font-size: 11pt;
+      }
+
+      header {
+        padding: 0 0 18px;
+        background: #ffffff;
+        color: #000000;
+      }
+
+      .company-name,
+      .metadata,
+      .print-button,
+      .notice,
+      .table-of-contents,
+      footer {
+        display: none;
+      }
+
+      .subtitle {
+        color: #333333;
+      }
+
+      .legal-document {
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .wrapper {
+        max-width: none;
+      }
+
+      h2 {
+        break-after: avoid;
+      }
+
+      .prize {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="wrapper">
+      <button
+        class="print-button"
+        type="button"
+        onclick="window.print()"
+      >
+        Imprimer / PDF
+      </button>
+
+      <div class="company-name">
+        Philip Morris Maghreb SARL
+      </div>
+
+      <h1>Termes et conditions</h1>
+
+      <p class="subtitle">
+        « ZYN - 10K Followers social media contest »
+      </p>
+
+      <div class="metadata">
+        <span class="metadata-item">
+          27 novembre - 27 décembre 2026
+        </span>
+
+        <span class="metadata-item">
+          Maroc
+        </span>
+
+        <span class="metadata-item">
+          Adultes uniquement
+        </span>
+
+        <span class="metadata-item">
+          Sans obligation d'achat
+        </span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <aside class="notice">
+      <strong>Informations à compléter avant publication</strong>
+
+      Les éléments en rose proviennent des mentions « préciser » du
+      document et doivent être validés avant la mise en ligne.
+    </aside>
+
+    <nav class="table-of-contents" aria-label="Sommaire">
+      <h2>Sommaire</h2>
+
+      <ol>
+        <li>
+          <a href="#article-1">Description et cadre juridique</a>
+        </li>
+
+        <li>
+          <a href="#article-2">Conditions et organisation</a>
+        </li>
+
+        <li>
+          <a href="#article-3">Durée</a>
+        </li>
+
+        <li>
+          <a href="#article-4">Éligibilité</a>
+        </li>
+
+        <li>
+          <a href="#article-5">Attribution des lots</a>
+        </li>
+
+        <li>
+          <a href="#article-6">Conditions générales</a>
+        </li>
+
+        <li>
+          <a href="#article-7">Données personnelles</a>
+        </li>
+
+        <li>
+          <a href="#article-8">Responsabilité</a>
+        </li>
+
+        <li>
+          <a href="#article-9">Cadre juridique</a>
+        </li>
+
+        <li>
+          <a href="#article-10">Dépôt et consultation</a>
+        </li>
+
+        <li>
+          <a href="#article-11">Acceptation</a>
+        </li>
+
+        <li>
+          <a href="#article-12">Contestations</a>
+        </li>
+
+        <li>
+          <a href="#article-13">Élection de domicile</a>
+        </li>
+      </ol>
+    </nav>
+
+    <article class="legal-document">
+      <section>
+        <p>
+          <strong>PHILIP MORRIS MAGHREB SARL</strong>, au capital
+          d'un million de dirhams (1 000 000 DHS), ayant son siège
+          social à Casablanca Business Towers, Tour Anfa Park,
+          18e étage, Avenue Main Street, Casablanca Finance City,
+          Casablanca, immatriculée au Registre du Commerce de
+          Casablanca sous le numéro 203913, inscrite sous
+          l'identifiant fiscal 1112097 et ICE 000029676000065,
+          dûment représentée par Madame Lamya Nassoh et Monsieur
+          Taylan Suer, agissant en qualité de co-gérants
+          (la « Société Organisatrice du jeu » ou « PMM »).
+        </p>
+      </section>
+
+      <section id="article-1">
+        <h2>
+          Article 1 - Description et cadre juridique de l'Activation
+        </h2>
+
+        <p>
+          Dans le cadre d'une de ses campagnes de communication,
+          PMM organise un jeu à caractère ludique
+          (l'« Activation »), ayant pour objet de créer une
+          interaction avec les consommateurs et visant à souligner
+          les principales caractéristiques de sa marque ZYN.
+          La mise en œuvre opérationnelle et l'animation de
+          l'Activation sont assurées par l'agence Extrême,
+          agissant pour le compte de PMM.
+        </p>
+
+        <p>
+          Cette Activation est soumise aux lois et règlements en
+          vigueur au Maroc, notamment au Dahir des obligations et
+          des contrats du 12 août 1913, à la loi n° 31-08 édictant
+          des mesures de protection du consommateur et à la loi
+          n° 09-08 relative à la protection des personnes physiques
+          à l'égard du traitement des données à caractère personnel.
+        </p>
+      </section>
+
+      <section id="article-2">
+        <h2>Article 2 - Conditions et organisation</h2>
+
+        <h3>Conditions de participation</h3>
+
+        <p>
+          L'Activation est destinée exclusivement aux fumeurs et
+          utilisateurs adultes de produits de nicotine, de
+          nationalité marocaine (le « Participant »).
+          Elle se tient sur le compte Instagram de la marque ZYN
+          sous le pseudonyme <strong>ZYN.Morocco</strong>.
+        </p>
+
+        <p>
+          Pour participer, le Participant doit remplir l'ensemble
+          des conditions suivantes :
+        </p>
+
+        <ul>
+          <li>
+            Être majeur(e) et fumeur(se) ou utilisateur(trice)
+            adulte de produits de nicotine ;
+          </li>
+
+          <li>
+            Aimer (« liker ») la publication Instagram dédiée
+            au concours ;
+          </li>
+
+          <li>
+            Suivre le compte Instagram ZYN.Morocco ;
+          </li>
+
+          <li>
+            Identifier (« taguer ») dans les commentaires de la
+            publication deux (2) fumeurs adultes.
+          </li>
+        </ul>
+
+        <p>
+          Toute participation ne respectant pas l'ensemble de ces
+          conditions ne pourra pas être prise en compte.
+        </p>
+
+        <h3>Organisation et attribution des lots</h3>
+
+        <p>
+          À l'issue de l'Activation, trois (3) gagnants seront
+          désignés, à raison d'un (1) gagnant par lot.
+        </p>
+
+        <p>
+          La désignation des gagnants s'effectuera par tirage au
+          sort le
+          <span class="to-complete">[DATE À PRÉCISER]</span>,
+          au moyen de
+          <span class="to-complete">
+            [OUTIL DE TIRAGE À PRÉCISER]
+          </span>,
+          parmi les Participants remplissant les conditions du
+          présent règlement.
+        </p>
+
+        <div class="prizes">
+          <div class="prize">
+            <strong>iPhone 16</strong>
+            128 Go, blanc
+            <br>
+            Valeur : 12 690,00 DHS
+          </div>
+
+          <div class="prize">
+            <strong>AirPods Max</strong>
+            White Silver
+            <br>
+            Valeur : 6 990,00 DHS
+          </div>
+
+          <div class="prize">
+            <strong>Apple Watch SE</strong>
+            Gen 2, Midnight, 44 mm
+            <br>
+            Valeur : 3 400,00 DHS
+          </div>
+        </div>
+
+        <p>
+          Les lots seront attribués selon les modalités suivantes :
+          <span class="to-complete">
+            [MODALITÉS D'ATTRIBUTION À PRÉCISER]
+          </span>.
+          Chaque gagnant pourra remporter un seul lot.
+        </p>
+
+        <p>
+          L'attribution est soumise à la vérification préalable du
+          respect de toutes les conditions, notamment celles
+          relatives à l'âge et au statut de fumeur ou d'utilisateur
+          adulte de produits de nicotine.
+        </p>
+
+        <p>
+          Les gagnants seront contactés par message privé depuis
+          le compte Instagram ZYN.Morocco. En l'absence de réponse
+          dans un délai de
+          <span class="to-complete">
+            [NOMBRE DE JOURS À PRÉCISER]
+          </span>,
+          ou en cas de non-respect des conditions, le lot pourra
+          être réattribué à un autre Participant désigné par
+          tirage au sort.
+        </p>
+
+        <p>
+          Cette Activation n'a pas de finalité lucrative.
+          Aucun achat n'est requis.
+        </p>
+      </section>
+
+      <section id="article-3">
+        <h2>Article 3 - Durée de l'Activation</h2>
+
+        <p>
+          L'Activation se déroulera du
+          <strong>27 novembre 2026</strong> au
+          <strong>27 décembre 2026</strong>.
+          Toute participation au-delà de ce délai ne sera pas
+          acceptée.
+        </p>
+      </section>
+
+      <section id="article-4">
+        <h2>
+          Article 4 - Conditions d'éligibilité et modalités de
+          participation
+        </h2>
+
+        <p>Les Participants doivent cumulativement :</p>
+
+        <ul>
+          <li>être majeurs, soit 18 ans grégoriens ;</li>
+
+          <li>
+            avoir la pleine capacité juridique et ne pas être
+            placés sous un régime de protection des incapables
+            majeurs ;
+          </li>
+
+          <li>être fumeurs ou fumeuses ;</li>
+
+          <li>
+            être de nationalité marocaine ou résider au Maroc.
+          </li>
+        </ul>
+
+        <p>
+          Sont exclus les personnes ne remplissant pas ces
+          conditions, les personnes travaillant pour PM Maghreb
+          SARL, Emiratie-Marocaine pour l'Industrie et la
+          Distribution (EMID), leurs agences et prestataires,
+          ainsi que toute personne ayant participé directement ou
+          indirectement à l'élaboration, la conception, la mise en
+          œuvre ou au contrôle de l'Activation, et les membres de
+          leur famille.
+        </p>
+
+        <p>
+          Toute fausse déclaration d'identité ou d'adresse entraîne
+          l'élimination immédiate et, le cas échéant, la restitution
+          du lot.
+        </p>
+      </section>
+
+      <section id="article-5">
+        <h2>Article 5 - Attribution des lots</h2>
+
+        <p>
+          Les lots doivent être acceptés tels qu'attribués et dans
+          l'état où ils se présentent. Aucune substitution n'est
+          permise. Le gagnant ne pourra demander un règlement en
+          espèces ou en nature en contrepartie du lot. Les lots
+          sont nominatifs, personnels et non cessibles.
+        </p>
+      </section>
+
+      <section id="article-6">
+        <h2>Article 6 - Conditions générales</h2>
+
+        <p>
+          Si l'Activation ne peut se dérouler comme prévu, ou si
+          son administration, sa sécurité, son impartialité, son
+          intégrité ou son bon fonctionnement sont compromis,
+          notamment à cause d'un virus, d'une intervention non
+          autorisée, d'une fraude, d'une panne ou de toute cause
+          indépendante de sa volonté, la Société Organisatrice se
+          réserve le droit d'annuler, d'arrêter, de modifier ou de
+          suspendre l'Activation.
+        </p>
+
+        <p>
+          La Société Organisatrice peut déclarer inadmissible toute
+          personne cherchant à fausser les résultats, contrevenant
+          au présent règlement ou entravant le bon fonctionnement
+          de l'Activation.
+        </p>
+
+        <p>
+          Elle se réserve le droit de modifier le règlement sans
+          modifier substantiellement les modalités et conditions
+          de participation. Toute modification donnera lieu à un
+          nouveau dépôt auprès de Maître Moncef RAYF, notaire à
+          Casablanca.
+        </p>
+      </section>
+
+      <section id="article-7">
+        <h2>
+          Article 7 - Autorisation d'utilisation des données
+          personnelles
+        </h2>
+
+        <p>
+          En participant, chaque Participant accepte que ses
+          données personnelles soient traitées par la Société
+          Organisatrice, responsable du traitement, et
+          éventuellement transférées à l'étranger à des
+          sous-traitants autorisés conformément aux lois
+          applicables.
+        </p>
+
+        <p>
+          Dans le cadre de la remise des lots, une photographie du
+          Participant pourra être prise. L'acceptation du règlement
+          vaut consentement exprès au traitement des données
+          personnelles, y compris l'image, exclusivement à des
+          fins internes.
+        </p>
+
+        <p>
+          Le Participant dispose de droits d'accès, de rectification
+          et d'opposition en contactant le
+          <strong>080 009 47 67</strong>.
+          Le traitement des données personnelles du gagnant a été
+          déclaré auprès de la CNDP sous le numéro
+          <strong>D-M-530/2017</strong>.
+        </p>
+      </section>
+
+      <section id="article-8">
+        <h2>Article 8 - Limitation de responsabilité</h2>
+
+        <p>
+          PMM décline toute responsabilité si l'Activation ou
+          l'attribution des lots est interrompue, arrêtée, reportée
+          ou annulée pour cause de force majeure, notamment liée à
+          une situation épidémique ou pandémique, ou à toute autre
+          cause étrangère dépassant son contrôle, y compris du fait
+          de distributeurs, points de vente, sponsors ou autres
+          tiers contribuant à l'Activation ou aux lots.
+        </p>
+
+        <p>
+          La Société Organisatrice ne pourra être tenue responsable
+          d'un préjudice personnel, physique, matériel, financier
+          ou autre survenu à l'occasion de la participation.
+        </p>
+      </section>
+
+      <section id="article-9">
+        <h2>Article 9 - Cadre juridique de l'Activation</h2>
+
+        <p>
+          La participation implique l'acceptation sans réserve du
+          présent règlement et du principe de l'Activation.
+          L'Activation est notamment soumise aux textes suivants :
+        </p>
+
+        <ul>
+          <li>
+            Loi n° 31-08 du 18 février 2011 relative à la
+            protection du consommateur ;
+          </li>
+
+          <li>
+            Décret n° 2-12-503 du 11 septembre 2013 pris pour
+            l'application de certaines dispositions de la
+            loi n° 31-08 ;
+          </li>
+
+          <li>
+            Arrêté ministériel n° 05-14 du 2 janvier 2014 relatif
+            au modèle type des documents, annonces et règlements
+            présentant une opération de loterie publicitaire ;
+          </li>
+
+          <li>
+            Dahir des obligations et des contrats du
+            12 août 1913 ;
+          </li>
+
+          <li>
+            Loi n° 09-08 relative à la protection des données
+            à caractère personnel.
+          </li>
+        </ul>
+      </section>
+
+      <section id="article-10">
+        <h2>Article 10 - Dépôt et consultation du règlement</h2>
+
+        <p>
+          Le règlement de cette Activation a fait l'objet d'un
+          dépôt auprès de l'étude notariale de Maître Moncef RAYF.
+          Il est accessible en ligne pendant toute la durée de
+          l'Activation via un lien mis à la disposition des
+          Participants.
+        </p>
+      </section>
+
+      <section id="article-11">
+        <h2>Article 11 - Acceptation du règlement</h2>
+
+        <p>
+          La participation à l'Activation implique l'acceptation
+          pleine et entière des dispositions du présent règlement.
+        </p>
+      </section>
+
+      <section id="article-12">
+        <h2>Article 12 - Contestations et litiges</h2>
+
+        <p>
+          Toute contestation ou réclamation relative au déroulement
+          ou au résultat de l'Activation doit faire l'objet d'un
+          écrit adressé au siège social de la Société Organisatrice
+          dans un délai maximum de sept (7) jours à compter de la
+          date de participation ou de réception des lots.
+        </p>
+
+        <p>
+          L'Activation est régie par la loi marocaine.
+          Tout litige sera tranché par les tribunaux compétents
+          du Royaume du Maroc.
+        </p>
+      </section>
+
+      <section id="article-13">
+        <h2>Article 13 - Élection de domicile</h2>
+
+        <p>
+          Pour l'exécution des présentes et de leurs suites,
+          domicile est élu au siège de la Société Organisatrice.
+        </p>
+
+        <div class="signature">
+          <p>
+            Fait à Casablanca, le
+            <strong>25 novembre 2026</strong>
+          </p>
+
+          <p>
+            <strong>
+              Madame Lamya Nassoh et Monsieur Taylan Suer
+            </strong>
+            <br>
+            Co-gérants
+            <br>
+            PHILIP MORRIS MAGHREB SARL
+          </p>
+        </div>
+      </section>
+
+      <p class="legal-note">
+        Version web structurée à partir du document fourni.
+        Faire valider le contenu final, les mentions à compléter
+        et les corrections rédactionnelles par les équipes
+        juridique, conformité et protection des données avant
+        publication.
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    Termes et conditions - ZYN 10K Followers 2026
+  </footer>
+</body>
+</html>
