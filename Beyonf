@@ -6,23 +6,22 @@
 
   <meta
     name="description"
-    content="Termes et conditions du concours ZYN - 10K Followers 2026."
+    content="Règlement du jeu BEYOND TOMBOLA, organisé par YKH Retail SARL en Tunisie."
   >
 
-  <title>Termes et conditions - ZYN 10K Followers 2026</title>
+  <title>Règlement du jeu BEYOND TOMBOLA</title>
 
   <style>
     :root {
-      --navy: #082638;
-      --cyan: #00a6c8;
-      --pink: #cf176e;
       --ink: #17212b;
       --muted: #66727f;
       --line: #dce3e8;
-      --background: #f4f7f8;
+      --bg: #f4f7f8;
       --paper: #ffffff;
-      --warning: #fff5d8;
-      --maximum-width: 960px;
+      --blue: #00a1df;
+      --navy: #082638;
+      --violet: #5b3cc4;
+      --max: 960px;
     }
 
     * {
@@ -35,42 +34,31 @@
 
     body {
       margin: 0;
-      background: var(--background);
+      background: var(--bg);
       color: var(--ink);
       font-family: Arial, Helvetica, sans-serif;
       font-size: 16px;
       line-height: 1.65;
     }
 
-    a {
-      color: #006d87;
-    }
-
-    a:focus-visible,
-    button:focus-visible {
-      outline: 3px solid #111111;
-      outline-offset: 3px;
+    .wrap {
+      width: min(100%, var(--max));
+      margin: auto;
     }
 
     header {
       padding: 58px 20px 46px;
       color: #ffffff;
-      background:
-        linear-gradient(
-          135deg,
-          #061d2b,
-          #064657 68%,
-          #80104f
-        );
+      background: linear-gradient(
+        135deg,
+        #071d2b,
+        #04506a 62%,
+        #5b3cc4
+      );
     }
 
-    .wrapper {
-      width: min(100%, var(--maximum-width));
-      margin: auto;
-    }
-
-    .company-name {
-      color: #91e4f2;
+    .kicker {
+      color: #a7e9f8;
       font-size: 0.8rem;
       font-weight: 700;
       letter-spacing: 0.14em;
@@ -85,91 +73,85 @@
 
     .subtitle {
       margin: 0;
-      color: #d9edf1;
-      font-size: 1.15rem;
+      color: #dceff4;
+      font-size: 1.12rem;
     }
 
-    .metadata {
+    .meta {
       display: flex;
       flex-wrap: wrap;
       gap: 9px;
       margin-top: 22px;
     }
 
-    .metadata-item {
+    .pill {
       padding: 6px 12px;
-      border: 1px solid rgba(255, 255, 255, 0.35);
+      border: 1px solid rgba(255,255,255,0.36);
       border-radius: 999px;
       font-size: 0.9rem;
     }
 
-    .print-button {
+    .download-button {
       float: right;
-      padding: 10px 14px;
-      border: 0;
+      display: inline-block;
+      padding: 11px 16px;
       border-radius: 10px;
       background: #ffffff;
       color: #102835;
       font-weight: 700;
-      cursor: pointer;
+      text-decoration: none;
+      transition: 0.2s ease;
+    }
+
+    .download-button:hover {
+      background: #eef5f7;
+      transform: translateY(-1px);
     }
 
     main {
       padding: 26px 20px 60px;
     }
 
-    .notice,
-    .table-of-contents,
-    .legal-document {
+    .toc,
+    .document {
+      background: var(--paper);
       border: 1px solid var(--line);
       border-radius: 17px;
-      background: var(--paper);
-      box-shadow: 0 10px 30px rgba(8, 38, 56, 0.06);
+      box-shadow: 0 10px 30px rgba(8,38,56,0.06);
     }
 
-    .notice {
-      margin-bottom: 18px;
-      padding: 17px 21px;
-      border-color: #ecd390;
-      background: var(--warning);
-      color: #735000;
-    }
-
-    .notice strong {
-      display: block;
-    }
-
-    .table-of-contents {
-      margin-bottom: 18px;
+    .toc {
       padding: 22px;
+      margin-bottom: 18px;
     }
 
-    .table-of-contents h2 {
+    .toc h2 {
       margin: 0 0 10px;
       font-size: 1.15rem;
     }
 
-    .table-of-contents ol {
-      margin: 0;
-      padding-left: 22px;
+    .toc ol {
       columns: 2;
       column-gap: 34px;
+      margin: 0;
+      padding-left: 22px;
     }
 
-    .table-of-contents li {
-      margin: 4px 0;
+    .toc li {
       break-inside: avoid;
+      margin: 4px 0;
     }
 
-    .table-of-contents a {
+    .toc a {
+      color: #006d87;
       text-decoration: none;
     }
 
-    .table-of-contents a:hover {
+    .toc a:hover {
       text-decoration: underline;
     }
 
-    .legal-document {
+    .document {
       padding: clamp(24px, 5vw, 56px);
     }
 
@@ -191,57 +173,44 @@
       border-top: 0;
     }
 
-    h3 {
-      margin: 1.3rem 0 0.4rem;
-      font-size: 1.06rem;
-    }
-
     p {
       margin: 0.65rem 0;
     }
 
-    ul {
-      padding-left: 1.25rem;
-    }
-
-    .prizes {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin: 16px 0;
+    ul,
+    ol {
+      padding-left: 1.35rem;
     }
 
     .prize {
-      padding: 15px;
-      border: 1px solid var(--line);
-      border-radius: 13px;
-      background: #fbfcfd;
+      margin: 16px 0;
+      padding: 18px;
+      border-left: 5px solid var(--violet);
+      border-radius: 10px;
+      background: #f6f3ff;
     }
 
     .prize strong {
       display: block;
-      color: #044759;
+      color: #38258f;
+      font-size: 1.08rem;
     }
 
-    .to-complete {
-      padding: 1px 5px;
-      border: 1px dashed var(--pink);
-      border-radius: 5px;
-      background: #fff0f7;
-      color: #8b0b4d;
-      font-weight: 700;
+    .contact {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 10px;
+      background: #eef9fc;
+    }
+
+    .contact a {
+      color: #006d87;
     }
 
     .signature {
-      margin-top: 30px;
+      margin-top: 28px;
       padding-top: 20px;
       border-top: 1px solid var(--line);
-    }
-
-    .legal-note {
-      margin-top: 32px;
-      color: var(--muted);
-      font-size: 0.9rem;
     }
 
     footer {
@@ -256,17 +225,13 @@
         padding-top: 38px;
       }
 
-      .print-button {
+      .download-button {
         float: none;
         margin-bottom: 20px;
       }
 
-      .table-of-contents ol {
+      .toc ol {
         columns: 1;
-      }
-
-      .prizes {
-        grid-template-columns: 1fr;
       }
     }
 
@@ -282,11 +247,10 @@
         color: #000000;
       }
 
-      .company-name,
-      .metadata,
-      .print-button,
-      .notice,
-      .table-of-contents,
+      .kicker,
+      .meta,
+      .download-button,
+      .toc,
       footer {
         display: none;
       }
@@ -295,560 +259,578 @@
         color: #333333;
       }
 
-      .legal-document {
+      .document {
         padding: 0;
         border: 0;
         box-shadow: none;
       }
 
-      .wrapper {
+      .wrap {
         max-width: none;
       }
 
       h2 {
         break-after: avoid;
       }
-
-      .prize {
-        break-inside: avoid;
-      }
     }
   </style>
 </head>
 
 <body>
-  <header>
-    <div class="wrapper">
-      <a
-  class="print"
-  href="./DOC-20261127-WA0015_261127_134612.pdf"
-  download="DOC-20261127-WA0015_261127_134612.pdf"
->
-  ↓ Télécharger le PDF
-</a>
 
-      <div class="company-name">
-        Philip Morris Maghreb SARL
+  <header>
+    <div class="wrap">
+
+      <a
+        href="./DOC-20261127-WA0015_261127_134612.pdf"
+        download
+        class="download-button"
+      >
+        ↓ Download Original PDF
+      </a>
+
+      <div class="kicker">
+        YKH Retail SARL
       </div>
 
-      <h1>Termes et conditions</h1>
+      <h1>Règlement du jeu</h1>
 
       <p class="subtitle">
-        « ZYN - 10K Followers social media contest »
+        « BEYOND TOMBOLA »
       </p>
 
-      <div class="metadata">
-        <span class="metadata-item">
-          27 novembre - 27 décembre 2026
+      <div class="meta">
+
+        <span class="pill">
+          28 novembre au 5 décembre 2026
         </span>
 
-        <span class="metadata-item">
-          Maroc
+        <span class="pill">
+          Tunisie
         </span>
 
-        <span class="metadata-item">
-          Adultes uniquement
+        <span class="pill">
+          Fumeurs adultes uniquement
         </span>
 
-        <span class="metadata-item">
-          Sans obligation d'achat
+        <span class="pill">
+          Un appareil IQOS ILUMA i Prime
         </span>
+
       </div>
+
     </div>
   </header>
 
-  <main class="wrapper">
-    <aside class="notice">
-      <strong>Informations à compléter avant publication</strong>
 
-      Les éléments en rose proviennent des mentions « préciser » du
-      document et doivent être validés avant la mise en ligne.
-    </aside>
+  <main class="wrap">
 
-    <nav class="table-of-contents" aria-label="Sommaire">
+    <nav class="toc" aria-label="Sommaire">
+
       <h2>Sommaire</h2>
 
       <ol>
         <li>
-          <a href="#article-1">Description et cadre juridique</a>
+          <a href="#article-1">
+            Durée de l'Activation
+          </a>
         </li>
 
         <li>
-          <a href="#article-2">Conditions et organisation</a>
+          <a href="#article-2">
+            Conditions d'éligibilité
+          </a>
         </li>
 
         <li>
-          <a href="#article-3">Durée</a>
+          <a href="#article-3">
+            Modalités de participation
+          </a>
         </li>
 
         <li>
-          <a href="#article-4">Éligibilité</a>
+          <a href="#article-4">
+            Tirage au sort
+          </a>
         </li>
 
         <li>
-          <a href="#article-5">Attribution des lots</a>
+          <a href="#article-5">
+            Attribution du lot
+          </a>
         </li>
 
         <li>
-          <a href="#article-6">Conditions générales</a>
+          <a href="#article-6">
+            Conditions générales
+          </a>
         </li>
 
         <li>
-          <a href="#article-7">Données personnelles</a>
+          <a href="#article-7">
+            Droit applicable et litige
+          </a>
         </li>
 
         <li>
-          <a href="#article-8">Responsabilité</a>
+          <a href="#article-8">
+            Acceptation
+          </a>
         </li>
 
         <li>
-          <a href="#article-9">Cadre juridique</a>
-        </li>
-
-        <li>
-          <a href="#article-10">Dépôt et consultation</a>
-        </li>
-
-        <li>
-          <a href="#article-11">Acceptation</a>
-        </li>
-
-        <li>
-          <a href="#article-12">Contestations</a>
-        </li>
-
-        <li>
-          <a href="#article-13">Élection de domicile</a>
+          <a href="#article-9">
+            Consultation du règlement
+          </a>
         </li>
       </ol>
+
     </nav>
 
-    <article class="legal-document">
+
+    <article class="document">
+
       <section>
-        <p>
-          <strong>PHILIP MORRIS MAGHREB SARL</strong>, au capital
-          d'un million de dirhams (1 000 000 DHS), ayant son siège
-          social à Casablanca Business Towers, Tour Anfa Park,
-          18e étage, Avenue Main Street, Casablanca Finance City,
-          Casablanca, immatriculée au Registre du Commerce de
-          Casablanca sous le numéro 203913, inscrite sous
-          l'identifiant fiscal 1112097 et ICE 000029676000065,
-          dûment représentée par Madame Lamya Nassoh et Monsieur
-          Taylan Suer, agissant en qualité de co-gérants
-          (la « Société Organisatrice du jeu » ou « PMM »).
-        </p>
-      </section>
 
-      <section id="article-1">
-        <h2>
-          Article 1 - Description et cadre juridique de l'Activation
-        </h2>
+        <h2>Présentation de l'Activation</h2>
 
         <p>
-          Dans le cadre d'une de ses campagnes de communication,
-          PMM organise un jeu à caractère ludique
-          (l'« Activation »), ayant pour objet de créer une
-          interaction avec les consommateurs et visant à souligner
-          les principales caractéristiques de sa marque ZYN.
-          La mise en œuvre opérationnelle et l'animation de
-          l'Activation sont assurées par l'agence Extrême,
-          agissant pour le compte de PMM.
+          <strong>Date d'entrée en vigueur :</strong>
+          du 28 novembre 2026 jusqu'au 5 décembre 2026.
         </p>
 
         <p>
-          Cette Activation est soumise aux lois et règlements en
-          vigueur au Maroc, notamment au Dahir des obligations et
-          des contrats du 12 août 1913, à la loi n° 31-08 édictant
-          des mesures de protection du consommateur et à la loi
-          n° 09-08 relative à la protection des personnes physiques
-          à l'égard du traitement des données à caractère personnel.
-        </p>
-      </section>
-
-      <section id="article-2">
-        <h2>Article 2 - Conditions et organisation</h2>
-
-        <h3>Conditions de participation</h3>
-
-        <p>
-          L'Activation est destinée exclusivement aux fumeurs et
-          utilisateurs adultes de produits de nicotine, de
-          nationalité marocaine (le « Participant »).
-          Elle se tient sur le compte Instagram de la marque ZYN
-          sous le pseudonyme <strong>ZYN.Morocco</strong>.
-        </p>
-
-        <p>
-          Pour participer, le Participant doit remplir l'ensemble
-          des conditions suivantes :
-        </p>
-
-        <ul>
-          <li>
-            Être majeur(e) et fumeur(se) ou utilisateur(trice)
-            adulte de produits de nicotine ;
-          </li>
-
-          <li>
-            Aimer (« liker ») la publication Instagram dédiée
-            au concours ;
-          </li>
-
-          <li>
-            Suivre le compte Instagram ZYN.Morocco ;
-          </li>
-
-          <li>
-            Identifier (« taguer ») dans les commentaires de la
-            publication deux (2) fumeurs adultes.
-          </li>
-        </ul>
-
-        <p>
-          Toute participation ne respectant pas l'ensemble de ces
-          conditions ne pourra pas être prise en compte.
-        </p>
-
-        <h3>Organisation et attribution des lots</h3>
-
-        <p>
-          À l'issue de l'Activation, trois (3) gagnants seront
-          désignés, à raison d'un (1) gagnant par lot.
-        </p>
-
-        <p>
-          La désignation des gagnants s'effectuera par tirage au
-          sort le
-          <span class="to-complete">[DATE À PRÉCISER]</span>,
-          au moyen de
-          <span class="to-complete">
-            [OUTIL DE TIRAGE À PRÉCISER]
-          </span>,
-          parmi les Participants remplissant les conditions du
-          présent règlement.
-        </p>
-
-        <div class="prizes">
-          <div class="prize">
-            <strong>iPhone 16</strong>
-            128 Go, blanc
-            <br>
-            Valeur : 12 690,00 DHS
-          </div>
-
-          <div class="prize">
-            <strong>AirPods Max</strong>
-            White Silver
-            <br>
-            Valeur : 6 990,00 DHS
-          </div>
-
-          <div class="prize">
-            <strong>Apple Watch SE</strong>
-            Gen 2, Midnight, 44 mm
-            <br>
-            Valeur : 3 400,00 DHS
-          </div>
-        </div>
-
-        <p>
-          Les lots seront attribués selon les modalités suivantes :
-          <span class="to-complete">
-            [MODALITÉS D'ATTRIBUTION À PRÉCISER]
-          </span>.
-          Chaque gagnant pourra remporter un seul lot.
-        </p>
-
-        <p>
-          L'attribution est soumise à la vérification préalable du
-          respect de toutes les conditions, notamment celles
-          relatives à l'âge et au statut de fumeur ou d'utilisateur
-          adulte de produits de nicotine.
-        </p>
-
-        <p>
-          Les gagnants seront contactés par message privé depuis
-          le compte Instagram ZYN.Morocco. En l'absence de réponse
-          dans un délai de
-          <span class="to-complete">
-            [NOMBRE DE JOURS À PRÉCISER]
-          </span>,
-          ou en cas de non-respect des conditions, le lot pourra
-          être réattribué à un autre Participant désigné par
-          tirage au sort.
+          Le « BEYOND TOMBOLA » est une activation
+          (l'« Activation »), organisée selon les instructions
+          et pour le compte de la société
+          <strong>YKH Retail SARL</strong>, société à
+          responsabilité limitée de droit tunisien, titulaire
+          de l'identifiant unique n° 1168559T, ayant son siège
+          social au 52, rue de l'Artisanat, La Charguia 2,
+          Ariana 2035 (la « Société Organisatrice »).
         </p>
 
         <p>
           Cette Activation n'a pas de finalité lucrative.
-          Aucun achat n'est requis.
+          Elle constitue une action d'animation commerciale
+          visant à souligner les principales caractéristiques
+          d'IQOS et à récompenser la fidélité de ses
+          consommateurs fumeurs adultes. La participation
+          est strictement limitée aux fumeurs adultes
+          remplissant les conditions prévues ci-dessous.
         </p>
+
       </section>
 
-      <section id="article-3">
-        <h2>Article 3 - Durée de l'Activation</h2>
+
+      <section id="article-1">
+
+        <h2>1. Durée de l'Activation</h2>
 
         <p>
-          L'Activation se déroulera du
-          <strong>27 novembre 2026</strong> au
-          <strong>27 décembre 2026</strong>.
-          Toute participation au-delà de ce délai ne sera pas
-          acceptée.
+          L'Activation est organisée du
+          <strong>28 novembre 2026</strong>
+          jusqu'au
+          <strong>5 décembre 2026</strong>.
         </p>
+
       </section>
 
-      <section id="article-4">
-        <h2>
-          Article 4 - Conditions d'éligibilité et modalités de
-          participation
-        </h2>
 
-        <p>Les Participants doivent cumulativement :</p>
+      <section id="article-2">
+
+        <h2>2. Conditions d'éligibilité</h2>
+
+        <p>
+          La participation est réservée aux personnes
+          remplissant cumulativement les conditions suivantes :
+        </p>
 
         <ul>
-          <li>être majeurs, soit 18 ans grégoriens ;</li>
+          <li>Être âgées d'au moins 18 ans ;</li>
 
           <li>
-            avoir la pleine capacité juridique et ne pas être
-            placés sous un régime de protection des incapables
+            Avoir la pleine capacité juridique et ne pas être
+            placées sous un régime de protection des incapables
             majeurs ;
           </li>
 
-          <li>être fumeurs ou fumeuses ;</li>
+          <li>Être un fumeur adulte ;</li>
 
           <li>
-            être de nationalité marocaine ou résider au Maroc.
+            Être de nationalité tunisienne ou résider
+            en Tunisie.
+          </li>
+        </ul>
+
+        <p>Sont exclus de toute participation :</p>
+
+        <ul>
+          <li>
+            Les participants ne remplissant pas les conditions
+            d'éligibilité ci-dessus ;
+          </li>
+
+          <li>
+            Les personnes travaillant pour les entités de
+            Philip Morris en Tunisie, YKH Retail SARL,
+            leurs agences de communication ou de marketing
+            direct, leurs prestataires, ainsi que toute personne
+            ayant participé directement ou indirectement à
+            l'élaboration, la conception, la mise en œuvre ou
+            au contrôle de l'Activation ;
+          </li>
+
+          <li>
+            Les membres de la famille de ces personnes et le
+            personnel de l'étude du notaire dépositaire du
+            règlement.
           </li>
         </ul>
 
         <p>
-          Sont exclus les personnes ne remplissant pas ces
-          conditions, les personnes travaillant pour PM Maghreb
-          SARL, Emiratie-Marocaine pour l'Industrie et la
-          Distribution (EMID), leurs agences et prestataires,
-          ainsi que toute personne ayant participé directement ou
-          indirectement à l'élaboration, la conception, la mise en
-          œuvre ou au contrôle de l'Activation, et les membres de
-          leur famille.
+          Une même personne ne peut participer qu'une seule fois.
+          Toute fausse déclaration concernant l'identité ou
+          l'adresse entraîne l'élimination immédiate de la
+          participation et, le cas échéant, la restitution du
+          gain, sans droit à dédommagement.
         </p>
 
-        <p>
-          Toute fausse déclaration d'identité ou d'adresse entraîne
-          l'élimination immédiate et, le cas échéant, la restitution
-          du lot.
-        </p>
       </section>
 
-      <section id="article-5">
-        <h2>Article 5 - Attribution des lots</h2>
+
+      <section id="article-3">
+
+        <h2>3. Modalités de participation</h2>
 
         <p>
-          Les lots doivent être acceptés tels qu'attribués et dans
-          l'état où ils se présentent. Aucune substitution n'est
-          permise. Le gagnant ne pourra demander un règlement en
-          espèces ou en nature en contrepartie du lot. Les lots
-          sont nominatifs, personnels et non cessibles.
+          Pour être valablement inscrit à l'Activation,
+          le Participant doit remplir cumulativement les
+          conditions suivantes :
         </p>
+
+        <ol>
+          <li>
+            Suivre le compte Instagram concerné par l'Activation ;
+          </li>
+
+          <li>
+            Aimer la publication dédiée à l'Activation ;
+          </li>
+
+          <li>
+            Commenter la publication en indiquant le nom
+            et la couleur de l'appareil de son choix ;
+          </li>
+
+          <li>
+            Identifier dans son commentaire trois (3)
+            personnes adultes.
+          </li>
+        </ol>
+
+        <p>
+          Toute participation ne respectant pas l'une de ces
+          conditions pourra être considérée comme non éligible.
+        </p>
+
+        <p>
+          À l'issue d'une période de sept (7) jours suivant la
+          fin de l'Activation, le gagnant sera tiré au sort parmi
+          les participants éligibles ayant respecté l'intégralité
+          des modalités de participation.
+        </p>
+
+        <p>
+          Le gagnant sera informé de son gain et pourra récupérer
+          son lot dans l'un des points de vente participants.
+        </p>
+
       </section>
 
-      <section id="article-6">
-        <h2>Article 6 - Conditions générales</h2>
+
+      <section id="article-4">
+
+        <h2>
+          4. Modalités du tirage au sort et désignation du gagnant
+        </h2>
 
         <p>
-          Si l'Activation ne peut se dérouler comme prévu, ou si
-          son administration, sa sécurité, son impartialité, son
-          intégrité ou son bon fonctionnement sont compromis,
-          notamment à cause d'un virus, d'une intervention non
-          autorisée, d'une fraude, d'une panne ou de toute cause
-          indépendante de sa volonté, la Société Organisatrice se
-          réserve le droit d'annuler, d'arrêter, de modifier ou de
-          suspendre l'Activation.
+          Le tirage au sort aura lieu au plus tard sept (7)
+          jours ouvrables après la clôture de l'Activation,
+          en présence d'un huissier de justice qui en dressera
+          procès-verbal.
         </p>
 
         <p>
-          La Société Organisatrice peut déclarer inadmissible toute
-          personne cherchant à fausser les résultats, contrevenant
-          au présent règlement ou entravant le bon fonctionnement
+          La liste des participations sera constituée par
+          l'extraction horodatée de tous les commentaires
+          publiés sous la publication dédiée pendant la durée
           de l'Activation.
         </p>
 
         <p>
-          Elle se réserve le droit de modifier le règlement sans
-          modifier substantiellement les modalités et conditions
-          de participation. Toute modification donnera lieu à un
-          nouveau dépôt auprès de Maître Moncef RAYF, notaire à
-          Casablanca.
+          L'huissier de justice contrôlera cette liste.
+          Les participations non conformes à l'article 3 et
+          les doublons seront écartés, une seule participation
+          étant retenue par compte.
         </p>
+
+        <p>
+          Le tirage désignera
+          <strong>un (1) gagnant et deux (2) suppléants</strong>,
+          classés selon l'ordre du tirage.
+        </p>
+
+        <p>
+          Le gagnant sera informé par message privé envoyé
+          depuis le compte Instagram officiel de l'Activation
+          dans les
+          <strong>quarante-huit (48) heures</strong>
+          suivant le tirage.
+        </p>
+
+        <p>
+          Il disposera de
+          <strong>cinq (5) jours calendaires</strong>
+          pour confirmer son acceptation.
+        </p>
+
+        <p>
+          Le lot sera attribué au suppléant suivant si le gagnant
+          ne répond pas dans ce délai, ne remplit pas les
+          conditions d'éligibilité ou refuse de signer la
+          décharge prévue à l'article 5.
+        </p>
+
+        <p>
+          Le lot sera remis dans l'un des points de vente
+          participants, sur présentation d'une pièce d'identité
+          en cours de validité permettant de vérifier les
+          conditions d'éligibilité, dans un délai de
+          <strong>trente (30) jours</strong>
+          suivant la confirmation.
+        </p>
+
+        <p>
+          Passé ce délai, le lot non retiré sera perdu pour le
+          gagnant et pourra être attribué à un suppléant.
+        </p>
+
+        <p>
+          Le procès-verbal de tirage sera tenu à la disposition
+          de tout participant qui en fait la demande.
+        </p>
+
+        <p>
+          Toute réclamation relative au tirage devra être adressée
+          par écrit à la Société Organisatrice dans un délai de
+          <strong>quinze (15) jours</strong>
+          suivant le tirage. Passé ce délai, aucune réclamation
+          ne sera recevable.
+        </p>
+
       </section>
+
+
+      <section id="article-5">
+
+        <h2>5. Attribution du lot</h2>
+
+        <p>
+          Dans le cadre de la présente Activation, un (1) seul
+          lot sera attribué à un (1) gagnant.
+        </p>
+
+        <div class="prize">
+
+          <strong>
+            IQOS ILUMA i Prime Édition Limitée BEYOND
+          </strong>
+
+          Valeur déclarée : 360 DT
+
+        </div>
+
+        <p>
+          Le gagnant pourra récupérer son lot dans l'un des
+          points de vente participants, après confirmation
+          qu'il répond aux conditions d'éligibilité.
+        </p>
+
+        <p>
+          Le lot doit être accepté tel qu'attribué et dans
+          l'état où il se présente. Aucune substitution
+          n'est permise.
+        </p>
+
+        <p>
+          En aucun cas, le gagnant ne pourra demander à recevoir
+          un règlement en espèces ou en nature en contrepartie
+          du lot.
+        </p>
+
+        <p>
+          Le gagnant devra accuser réception de la remise de
+          son gain et signer une décharge.
+        </p>
+
+        <p>
+          En cas de refus de signer la décharge, la Société
+          Organisatrice se réserve le droit de ne pas attribuer
+          le gain au gagnant.
+        </p>
+
+      </section>
+
+
+      <section id="article-6">
+
+        <h2>6. Conditions générales</h2>
+
+        <p>
+          La participation à la présente Activation implique
+          l'acceptation pleine et entière des dispositions
+          des présents termes et conditions.
+        </p>
+
+        <p>
+          Si l'Activation ne peut se dérouler comme prévu,
+          ou si son administration, sa sécurité, son impartialité,
+          son intégrité ou son bon fonctionnement sont compromis,
+          notamment à cause d'une défaillance du système
+          informatique, d'un virus, d'une intervention non
+          autorisée, d'une fraude, d'une panne ou de toute autre
+          cause indépendante de sa volonté, la Société
+          Organisatrice se réserve le droit d'annuler,
+          d'arrêter, de modifier ou de suspendre l'Activation.
+        </p>
+
+        <p>
+          Toute modification fera l'objet d'un avenant déposé
+          chez le même notaire.
+        </p>
+
+        <p>
+          La Société Organisatrice se réserve également le droit
+          de déclarer inadmissible toute personne qui chercherait
+          à fausser le déroulement de l'Activation, qui
+          contreviendrait aux présents termes et conditions ou
+          qui entraverait son bon fonctionnement d'une quelconque
+          manière.
+        </p>
+
+        <p>
+          La Société Organisatrice se réserve enfin le droit de
+          modifier le règlement sans toutefois modifier de façon
+          substantielle les modalités et conditions de
+          participation.
+        </p>
+
+      </section>
+
 
       <section id="article-7">
-        <h2>
-          Article 7 - Autorisation d'utilisation des données
-          personnelles
-        </h2>
+
+        <h2>7. Droit applicable - litige</h2>
 
         <p>
-          En participant, chaque Participant accepte que ses
-          données personnelles soient traitées par la Société
-          Organisatrice, responsable du traitement, et
-          éventuellement transférées à l'étranger à des
-          sous-traitants autorisés conformément aux lois
-          applicables.
+          Les présents termes et conditions sont soumis au
+          droit tunisien.
         </p>
 
         <p>
-          Dans le cadre de la remise des lots, une photographie du
-          Participant pourra être prise. L'acceptation du règlement
-          vaut consentement exprès au traitement des données
-          personnelles, y compris l'image, exclusivement à des
-          fins internes.
+          En cas de litige lié à l'exécution ou à
+          l'interprétation des présents termes et conditions,
+          seuls les tribunaux de Tunis sont compétents.
         </p>
 
-        <p>
-          Le Participant dispose de droits d'accès, de rectification
-          et d'opposition en contactant le
-          <strong>080 009 47 67</strong>.
-          Le traitement des données personnelles du gagnant a été
-          déclaré auprès de la CNDP sous le numéro
-          <strong>D-M-530/2017</strong>.
-        </p>
+        <div class="contact">
+
+          <strong>Réclamation ou litige</strong>
+
+          <br>
+
+          Téléphone :
+          <a href="tel:80104767">
+            80 104 767
+          </a>
+
+          <br>
+
+          E-mail :
+          <a href="mailto:contact.tn@iqos.com">
+            contact.tn@iqos.com
+          </a>
+
+        </div>
+
       </section>
+
 
       <section id="article-8">
-        <h2>Article 8 - Limitation de responsabilité</h2>
 
-        <p>
-          PMM décline toute responsabilité si l'Activation ou
-          l'attribution des lots est interrompue, arrêtée, reportée
-          ou annulée pour cause de force majeure, notamment liée à
-          une situation épidémique ou pandémique, ou à toute autre
-          cause étrangère dépassant son contrôle, y compris du fait
-          de distributeurs, points de vente, sponsors ou autres
-          tiers contribuant à l'Activation ou aux lots.
-        </p>
+        <h2>8. Acceptation des termes et conditions</h2>
 
-        <p>
-          La Société Organisatrice ne pourra être tenue responsable
-          d'un préjudice personnel, physique, matériel, financier
-          ou autre survenu à l'occasion de la participation.
-        </p>
+        <p>Le Participant accepte :</p>
+
+        <ol>
+          <li>
+            les présents termes et conditions de l'Activation ;
+          </li>
+
+          <li>
+            le traitement de ses données personnelles par
+            l'Organisateur dans le cadre de sa participation à
+            l'Activation, conformément aux dispositions de la
+            législation tunisienne relative à la protection des
+            données personnelles.
+          </li>
+        </ol>
+
       </section>
+
 
       <section id="article-9">
-        <h2>Article 9 - Cadre juridique de l'Activation</h2>
+
+        <h2>9. Consultation des termes et conditions</h2>
 
         <p>
-          La participation implique l'acceptation sans réserve du
-          présent règlement et du principe de l'Activation.
-          L'Activation est notamment soumise aux textes suivants :
-        </p>
-
-        <ul>
-          <li>
-            Loi n° 31-08 du 18 février 2011 relative à la
-            protection du consommateur ;
-          </li>
-
-          <li>
-            Décret n° 2-12-503 du 11 septembre 2013 pris pour
-            l'application de certaines dispositions de la
-            loi n° 31-08 ;
-          </li>
-
-          <li>
-            Arrêté ministériel n° 05-14 du 2 janvier 2014 relatif
-            au modèle type des documents, annonces et règlements
-            présentant une opération de loterie publicitaire ;
-          </li>
-
-          <li>
-            Dahir des obligations et des contrats du
-            12 août 1913 ;
-          </li>
-
-          <li>
-            Loi n° 09-08 relative à la protection des données
-            à caractère personnel.
-          </li>
-        </ul>
-      </section>
-
-      <section id="article-10">
-        <h2>Article 10 - Dépôt et consultation du règlement</h2>
-
-        <p>
-          Le règlement de cette Activation a fait l'objet d'un
-          dépôt auprès de l'étude notariale de Maître Moncef RAYF.
-          Il est accessible en ligne pendant toute la durée de
-          l'Activation via un lien mis à la disposition des
-          Participants.
-        </p>
-      </section>
-
-      <section id="article-11">
-        <h2>Article 11 - Acceptation du règlement</h2>
-
-        <p>
-          La participation à l'Activation implique l'acceptation
-          pleine et entière des dispositions du présent règlement.
-        </p>
-      </section>
-
-      <section id="article-12">
-        <h2>Article 12 - Contestations et litiges</h2>
-
-        <p>
-          Toute contestation ou réclamation relative au déroulement
-          ou au résultat de l'Activation doit faire l'objet d'un
-          écrit adressé au siège social de la Société Organisatrice
-          dans un délai maximum de sept (7) jours à compter de la
-          date de participation ou de réception des lots.
+          Le présent règlement est disponible à titre gratuit
+          à toute personne qui en fait la demande.
         </p>
 
         <p>
-          L'Activation est régie par la loi marocaine.
-          Tout litige sera tranché par les tribunaux compétents
-          du Royaume du Maroc.
-        </p>
-      </section>
-
-      <section id="article-13">
-        <h2>Article 13 - Élection de domicile</h2>
-
-        <p>
-          Pour l'exécution des présentes et de leurs suites,
-          domicile est élu au siège de la Société Organisatrice.
+          Il est déposé chez le notaire
+          <strong>Maître LAGREM Houcine</strong>.
         </p>
 
         <div class="signature">
-          <p>
-            Fait à Casablanca, le
-            <strong>25 novembre 2026</strong>
-          </p>
 
           <p>
             <strong>
-              Madame Lamya Nassoh et Monsieur Taylan Suer
+              Règlement déposé le 24 novembre 2026
             </strong>
-            <br>
-            Co-gérants
-            <br>
-            PHILIP MORRIS MAGHREB SARL
           </p>
+
+          <p>
+            Maître LAGREM Houcine, Notaire
+            <br>
+            YKH Retail SARL
+          </p>
+
         </div>
+
       </section>
 
-      <p class="legal-note">
-        Version web structurée à partir du document fourni.
-        Faire valider le contenu final, les mentions à compléter
-        et les corrections rédactionnelles par les équipes
-        juridique, conformité et protection des données avant
-        publication.
-      </p>
     </article>
+
   </main>
 
+
   <footer>
-    Termes et conditions - ZYN 10K Followers 2026
+    Règlement du jeu BEYOND TOMBOLA - YKH Retail SARL
   </footer>
+
 </body>
 </html>
