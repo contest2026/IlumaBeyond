@@ -319,13 +319,13 @@
 <body>
   <header>
     <div class="wrapper">
-      <button
-        class="print-button"
-        type="button"
-        onclick="window.print()"
-      >
-        Imprimer / PDF
-      </button>
+      <a
+  class="print"
+  href="./DOC-20261127-WA0015_261127_134612.pdf"
+  download="DOC-20261127-WA0015_261127_134612.pdf"
+>
+  ↓ Télécharger le PDF
+</a>
 
       <div class="company-name">
         Philip Morris Maghreb SARL
